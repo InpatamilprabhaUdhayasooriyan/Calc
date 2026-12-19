@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: purple;
+    
+}
+
+.calculator
+{
+    border-style: solid;
+    width: 20%;
+    background-color: purple;
+    padding: 10px;
+    border-radius: 10px;
+}
+nav
+{
+    color: rgb(0, 0, 0);
+    font-size: medium;
+    width: 100%;
+    top:0;
+    right:0;
+}
+.row1
+{
+    display: flex;
+    margin:7px;
+    justify-content: space-evenly;
+}
+.row2
+{
+    display: flex;
+    margin: 7px;
+    justify-content: space-evenly;
+}
+.row3
+{
+    display: flex;
+    margin:7px;
+    justify-content: space-evenly;
+}
+.row4
+{
+    display: flex;
+    margin:7px;
+    justify-content: space-evenly;
+}
+
