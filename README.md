@@ -147,7 +147,7 @@ function clearDisplay()
 ```    
 
 ## OUTPUT:
-![alt text](image.png)
+![alt text](<Screenshot 2026-12-19 233235.png>)
 
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
